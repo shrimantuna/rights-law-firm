@@ -200,7 +200,7 @@ export default function About() {
               <div className="about-est-text">
                 <span>Est.</span>
                 <span className="about-est-year">1991</span>
-                <span>Nairobi, Kenya</span>
+                <span>Kathmandu, Nepal</span>
               </div>
             </div>
           </div>

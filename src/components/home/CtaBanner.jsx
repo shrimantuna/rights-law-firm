@@ -92,7 +92,7 @@ export default function CtaBanner() {
         </div>
         <div className="cta-actions">
           <Link href="/contact" className="cta-btn-primary">
-            Book a Free Consultation
+            Book a Consultation
           </Link>
           <Link href="/practice-areas" className="cta-btn-secondary">
             Explore Our Practice Areas
