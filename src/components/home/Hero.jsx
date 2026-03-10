@@ -231,7 +231,7 @@ export default function Hero() {
         .hero-year {
           position: absolute;
           left: 80px;
-          bottom: 90px;
+          bottom: 60px;
           font-family: 'Josefin Sans', sans-serif;
           font-size: 9px;
           font-weight: 200;
@@ -300,7 +300,7 @@ export default function Hero() {
         </div>
 
         <span className={`hero-year ${visible ? 'visible' : ''}`}>
-          Est. 1991 · Nairobi, Kenya
+          Est. 1991 · Kathmandu, Nepal 
         </span>
       </section>
     </>
